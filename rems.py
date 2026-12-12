@@ -23,6 +23,9 @@ SITIOS = {
     "Yaque del Sur · Las Yayas de Viajama (Azua)": dict(
         titulo="Río Yaque del Sur", bbox=(-71.16, 18.43, -70.92, 18.59), escena=(-71.0805, 18.47, -70.9612, 18.59), nombres_rio=["Yaque del Sur"],
         subtitulo="Altura sobre el río en Las Yayas de Viajama (Azua, República Dominicana)", rumbo=30, dist=8000, cabeceo=26, tx=0.40, ty=0.40),
+    "Yaque del Sur · Quita Coraza (Azua)": dict(
+        titulo="Río Yaque del Sur", bbox=(-71.1552, 18.4091, -70.9847, 18.5447), escena=(-71.1268, 18.4362, -71.0131, 18.5176), nombres_rio=["Yaque del Sur"],
+        subtitulo="Altura sobre el río en Quita Coraza (Azua, República Dominicana)", rumbo=20, dist=7800, cabeceo=26, tx=0.5, ty=0.5),
     "Bajabonico · Imbert y Guananico (Puerto Plata)": dict(
         titulo="Río Bajabonico", bbox=(-71.0, 19.71, -70.78, 19.87), escena=(-70.9828, 19.7587, -70.8568, 19.8252), nombres_rio=["Bajabonico"],
         subtitulo="Altura sobre el río entre Imbert y Guananico (Puerto Plata, República Dominicana)", rumbo=150, dist=7500, cabeceo=26, tx=0.60, ty=0.53),

@@ -12,6 +12,9 @@ Más ejemplos (mismos parámetros, solo cambian `bbox`, `escena` y la cámara):
 ![Río Yaque del Sur en Las Yayas de Viajama](ejemplos/yaque_del_sur_las_yayas.jpg)
 `rems.generar("Río Yaque del Sur", bbox=(-71.16, 18.43, -70.92, 18.59), escena=(-71.0805, 18.47, -70.9612, 18.59), nombres_rio=["Yaque del Sur"], rumbo=30, dist=8000, cabeceo=26, tx=0.40, ty=0.40)`
 
+![Río Yaque del Sur en Quita Coraza](ejemplos/yaque_del_sur_quita_coraza.jpg)
+`rems.generar(**rems.SITIOS["Yaque del Sur · Quita Coraza (Azua)"])` (centrado en 18.4769, -71.0699; es un sitio personalizado de 12 × 9 km con `rumbo=20`)
+
 ![Río Bajabonico](ejemplos/bajabonico.jpg)
 `rems.generar("Río Bajabonico", bbox=(-71.0, 19.71, -70.78, 19.87), escena=(-70.9828, 19.7587, -70.8568, 19.8252), nombres_rio=["Bajabonico"], rumbo=150, dist=7500, cabeceo=26, tx=0.60, ty=0.53)`
 
