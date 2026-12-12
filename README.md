@@ -1,5 +1,7 @@
 # REMS
 
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Eliu0731/REMS/blob/main/rems_colab.ipynb)
+
 Mapa de **altura sobre el río** en vista oblicua para la República Dominicana: el relieve flota sobre un cielo azul oscuro y se tiñe según los metros que hay sobre el cauce más cercano
 (azul oscuro = el río, crema = terreno alto). Se calcula con el DTM de 15 m de Google (GEM-15) y el cauce de OpenStreetMap, y se renderiza con Blender (Cycles).
 
@@ -13,7 +15,10 @@ Más ejemplos (mismos parámetros, solo cambian `bbox`, `escena` y la cámara):
 ![Río Bajabonico](ejemplos/bajabonico.jpg)
 `rems.generar("Río Bajabonico", bbox=(-71.0, 19.71, -70.78, 19.87), escena=(-70.9828, 19.7587, -70.8568, 19.8252), nombres_rio=["Bajabonico"], rumbo=150, dist=7500, cabeceo=26, tx=0.60, ty=0.53)`
 
-## Uso
+## Uso en Colab
+Abre `rems_colab.ipynb` con el botón de arriba: eliges el sitio en una lista (o pones tus coordenadas), la resolución y las muestras, y descargas la imagen. Instala Blender 4.2 portable en la sesión (`rems.instalar_blender()`); no necesita GPU. Un borrador de 960×540 tarda unos 15 s; el render completo (2400×1350, 40 muestras), unos 3 min.
+
+## Uso en Python
 ```python
 import rems
 rems.generar(

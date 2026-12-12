@@ -15,6 +15,44 @@ EPSG = 32619                                   # UTM 19N: toda la República Dom
 RAMPA = [(0, (8, 28, 64)), (0.22, (20, 66, 122)), (0.45, (66, 142, 168)), (0.64, (150, 190, 184)), (0.82, (186, 186, 168)), (1, (172, 169, 158))]
 
 
+# ---------------------------------------------------------------- sitios listos y ayudas
+SITIOS = {
+    "Yaque del Norte · Mao y Esperanza (Valverde)": dict(
+        titulo="Río Yaque del Norte", bbox=(-71.14, 19.44, -70.80, 19.66), escena=(-71.04002, 19.44115, -70.79975, 19.63286),
+        subtitulo="Altura sobre el río, entre Mao y Esperanza (Valverde, República Dominicana)"),
+    "Yaque del Sur · Las Yayas de Viajama (Azua)": dict(
+        titulo="Río Yaque del Sur", bbox=(-71.16, 18.43, -70.92, 18.59), escena=(-71.0805, 18.47, -70.9612, 18.59), nombres_rio=["Yaque del Sur"],
+        subtitulo="Altura sobre el río en Las Yayas de Viajama (Azua, República Dominicana)", rumbo=30, dist=8000, cabeceo=26, tx=0.40, ty=0.40),
+    "Bajabonico · Imbert y Guananico (Puerto Plata)": dict(
+        titulo="Río Bajabonico", bbox=(-71.0, 19.71, -70.78, 19.87), escena=(-70.9828, 19.7587, -70.8568, 19.8252), nombres_rio=["Bajabonico"],
+        subtitulo="Altura sobre el río entre Imbert y Guananico (Puerto Plata, República Dominicana)", rumbo=150, dist=7500, cabeceo=26, tx=0.60, ty=0.53),
+}
+
+
+def sitio_personalizado(lat, lon, ancho_km=12, fondo_km=9, rio=None, rumbo=30, titulo=None, subtitulo=""):
+    """Parámetros para generar() de una escena centrada en (lat, lon): ancho_km (este-oeste) × fondo_km (norte-sur). rio: fragmento del nombre en OpenStreetMap (None = todos los ríos).
+    rumbo: hacia dónde mira la cámara en grados (0 = norte, 90 = este, 180 = sur). El DEM se calcula en la escena más 3 km de margen."""
+    kx, ky = 111.32 * math.cos(math.radians(lat)), 110.57
+    dx, dy, mx, my = ancho_km / 2 / kx, fondo_km / 2 / ky, 3 / kx, 3 / ky
+    return dict(titulo=titulo or (f"Río {rio}" if rio else "Altura sobre el río"), subtitulo=subtitulo or f"Altura sobre el río cerca de {lat:.3f}, {lon:.3f} (República Dominicana)",
+                bbox=(lon - dx - mx, lat - dy - my, lon + dx + mx, lat + dy + my), escena=(lon - dx, lat - dy, lon + dx, lat + dy), nombres_rio=[rio] if rio else None,
+                rumbo=rumbo, dist=round(0.65 * max(ancho_km, fondo_km) * 1000), cabeceo=26, tx=0.5, ty=0.5)
+
+
+BLENDER_URL = "https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz"
+
+
+def instalar_blender(destino="blender_portable"):
+    """Descarga Blender 4.2 LTS portable (Linux, ~350 MB) y devuelve la ruta al ejecutable; pásala a generar(blender=...). Útil en Google Colab."""
+    import tarfile
+    exe = os.path.join(destino, "blender-4.2.3-linux-x64", "blender")
+    if os.path.exists(exe): return os.path.abspath(exe)
+    os.makedirs(destino, exist_ok=True); tar = os.path.join(destino, "b.tar.xz")
+    subprocess.run(["curl", "-sL", "-o", tar, BLENDER_URL], check=True)
+    with tarfile.open(tar) as t: t.extractall(destino)
+    os.remove(tar); return os.path.abspath(exe)
+
+
 # ---------------------------------------------------------------- datos
 def dem(bbox, trabajo, cs=15):
     """Lee el GEM-15 que cubre bbox=(lon0, lat0, lon1, lat1). Devuelve (A, transform) en UTM 19N; NaN = sin dato (el DTM enmascara el agua)."""
@@ -134,11 +172,14 @@ def generar(titulo, bbox, escena=None, salida=None, trabajo="trabajo_rems", nomb
     exageracion (vertical), az_sol/el_sol (° del sol). desvanecer: fracción de la escena que se difumina hacia el horizonte."""
     from pyproj import Transformer
     os.makedirs(trabajo, exist_ok=True); salida = salida or f"{titulo.lower().replace(' ', '_')}.jpg"
-    ca = os.path.join(trabajo, "dem.npy")
-    if reutilizar and os.path.exists(ca): A = np.load(ca); X0, Y1 = json.load(open(os.path.join(trabajo, "meta.json")))["X0Y1"]; from rasterio.transform import from_origin; tr = from_origin(X0, Y1, 15, 15)
+    ca, mp = os.path.join(trabajo, "dem.npy"), os.path.join(trabajo, "meta.json")
+    meta = json.load(open(mp)) if os.path.exists(mp) else {}
+    if reutilizar and os.path.exists(ca) and meta.get("bbox") == [round(v, 6) for v in bbox]:      # el DEM en caché solo vale si es de este mismo bbox
+        A = np.load(ca); from rasterio.transform import from_origin; tr = from_origin(meta["X0Y1"][0], meta["X0Y1"][1], 15, 15)
     else:
-        A, tr = dem(bbox, trabajo); np.save(ca, A); json.dump({"X0Y1": [tr.c, tr.f]}, open(os.path.join(trabajo, "meta.json"), "w"))
+        A, tr = dem(bbox, trabajo); np.save(ca, A); json.dump({"X0Y1": [tr.c, tr.f], "bbox": [round(v, 6) for v in bbox]}, open(mp, "w"))
     lineas = rios_osm(bbox, nombres_rio); print(f"DEM {A.shape}, {len(lineas)} líneas de río")
+    if not lineas: raise SystemExit(f"No encontré ningún río{' con ' + str(nombres_rio) if nombres_rio else ''} dentro de la zona. Revisa el nombre (OpenStreetMap suele escribirlo «Río Nombre») o déjalo vacío para usar todos los ríos.")
     hand, z, agua = altura_sobre_rio(A, tr, lineas)
     j0, j1, i0, i1 = 0, A.shape[1], 0, A.shape[0]
     if escena:
