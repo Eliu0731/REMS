@@ -1,0 +1,233 @@
+puntuacion,rio,provincia,municipio,cerca_de,lat,lon,sinuosidad,bajo,medio,alto,cero,p95_m
+2.062,Río Yaque del Norte,Valverde,Mao,Amina,19.5506,-70.9696,2.58,0.16,0.6,0.24,0.04,59
+2.049,Río Yaque del Norte,Valverde,Esperanza,Amina,19.5524,-70.9584,2.42,0.17,0.56,0.27,0.05,58
+1.878,Río San Juan,San Juan,San Juan,San Juan de la Maguana,18.7825,-71.2382,2.06,0.21,0.57,0.21,0.06,90
+1.826,Río Yuboa,Monseñor Nouel,Piedra Blanca,Piedra Blanca,18.8589,-70.3541,2.2,0.26,0.31,0.42,0.11,328
+1.758,Río Bajabonico,Puerto Plata,Imbert,Guananico,19.7912,-70.8946,2.0,0.14,0.42,0.44,0.05,111
+1.749,Río Tocino,Elías Piña,Bánica,Bánica,19.0534,-71.6716,2.3,0.13,0.38,0.49,0.05,141
+1.721,Río Yaque del Sur,Barahona,Vicente Noble,Vicente Noble,18.4362,-71.1308,1.87,0.15,0.27,0.58,0.05,186
+1.695,Río Boba,María Trinidad Sánchez,Nagua,,19.4313,-70.0243,2.22,0.28,0.54,0.17,0.07,96
+1.694,Río Yásica,Espaillat,Jamao Al Norte,Jamao al Norte,19.6598,-70.4435,1.79,0.15,0.23,0.62,0.04,213
+1.678,Río Chacuey,Sánchez Ramírez,Cotuí,,19.0342,-70.0653,2.01,0.13,0.48,0.39,0.03,141
+1.665,Rivière Macassie,,,,18.9607,-71.8464,2.36,0.12,0.36,0.52,0.05,135
+1.656,Rio Amina,Valverde,Mao,Amina,19.5017,-70.9893,1.97,0.14,0.45,0.42,0.06,128
+1.643,Rivière Macassie,,,,18.9629,-71.8353,2.19,0.12,0.33,0.54,0.06,142
+1.614,Río Yonú,La Altagracia,Higüey,,18.7847,-68.6763,1.71,0.24,0.38,0.38,0.04,201
+1.595,Rio Amina,Valverde,Mao,Amina,19.5135,-70.9963,1.75,0.16,0.46,0.38,0.06,115
+1.566,Río Ozama,Monte Plata,Yamasá,Don Juan,18.7921,-69.9507,2.62,0.11,0.69,0.19,0.01,73
+1.56,Río Yonú,La Altagracia,Higüey,,18.7802,-68.692,1.74,0.15,0.36,0.49,0.07,289
+1.54,Río Veragua,Espaillat,Gaspar Hernández,Veragua Arriba,19.5987,-70.3308,2.01,0.14,0.19,0.68,0.07,326
+1.521,Río Yaque del Sur,Baoruco,Tamayo,Vicente Noble,18.4262,-71.1421,1.8,0.24,0.28,0.48,0.1,177
+1.497,Río Boba,María Trinidad Sánchez,Nagua,,19.4304,-70.0118,2.14,0.31,0.54,0.16,0.07,96
+1.475,Río Yásica,Espaillat,Jamao Al Norte,Jamao al Norte,19.6601,-70.4582,1.99,0.12,0.2,0.68,0.04,223
+1.455,Rio Mao,Valverde,Mao,Mao,19.5098,-71.0848,1.6,0.16,0.38,0.46,0.06,223
+1.453,Río Chacuey,Sánchez Ramírez,Cotuí,Cevicos,19.0205,-70.0627,1.86,0.12,0.45,0.42,0.04,161
+1.451,Río Ozama,Monte Plata,Yamasá,Don Juan,18.7821,-69.9496,2.52,0.13,0.71,0.16,0.02,75
+1.442,Río Bajabonico,Puerto Plata,Imbert,Imbert,19.7765,-70.8689,1.82,0.13,0.37,0.51,0.04,115
+1.42,Río Yaque del Norte,Santiago,Santiago,Villa González,19.5029,-70.7899,1.53,0.14,0.53,0.33,0.02,65
+1.416,Río Boyá,Monte Plata,Monte Plata,Monte Plata,18.8582,-69.7555,1.6,0.15,0.33,0.51,0.08,158
+1.411,Río Bajabonico,Puerto Plata,Imbert,Imbert,19.7851,-70.8818,2.04,0.11,0.4,0.49,0.03,105
+1.404,Río Yuboa,Monseñor Nouel,Piedra Blanca,Piedra Blanca,18.8454,-70.3543,1.83,0.31,0.24,0.44,0.16,364
+1.388,Río Yuna,Sánchez Ramírez,Cotuí,,18.9416,-70.2723,1.64,0.13,0.36,0.51,0.02,263
+1.376,Río Cuarón,El Seibo,Miches,,18.9385,-68.946,1.55,0.18,0.36,0.47,0.08,276
+1.372,Río Caña,San Juan,Las Matas De Farfán,Matayaya,18.8604,-71.589,2.05,0.11,0.52,0.37,0.04,198
+1.348,Río Guayubín,Monte Cristi,Guayubín,,19.5883,-71.4044,1.92,0.11,0.52,0.37,0.03,107
+1.338,Río Camú,La Vega,La Vega,La Vega,19.2375,-70.5354,1.55,0.23,0.4,0.37,0.09,245
+1.327,Río Jima,Monseñor Nouel,Bonao,Sabana del Puerto,19.0089,-70.4493,1.54,0.26,0.24,0.5,0.09,490
+1.315,Río Yaque del Norte,Santiago,Bisonó,Villa Bisonó,19.5426,-70.8926,1.83,0.11,0.49,0.4,0.02,70
+1.31,Rio Yabon,Hato Mayor,Sabana De La Mar,El Valle,18.9962,-69.3746,2.02,0.1,0.56,0.34,0.02,158
+1.299,Río Yaque del Sur,San Juan,San Juan,Villarpando,18.6904,-71.0524,1.51,0.25,0.24,0.51,0.09,287
+1.292,Rio Amina,Santiago,San José De Las Matas,,19.4401,-70.9667,2.81,0.09,0.23,0.67,0.05,263
+1.28,Rio Amina,Santiago,San José De Las Matas,,19.4293,-70.9663,2.31,0.09,0.22,0.69,0.04,285
+1.28,Río Chacuey,Sánchez Ramírez,Cotuí,Cotuí,19.0946,-70.1012,1.58,0.33,0.5,0.17,0.04,71
+1.277,Río Guayubín,Monte Cristi,Guayubín,,19.6028,-71.4025,1.62,0.12,0.54,0.34,0.04,104
+1.273,Río Veragua,Espaillat,Gaspar Hernández,Veragua Arriba,19.6109,-70.3378,1.77,0.2,0.17,0.63,0.1,296
+1.254,Río Jima,Monseñor Nouel,Bonao,Sabana del Puerto,19.0218,-70.4368,1.5,0.31,0.27,0.42,0.11,578
+1.251,Río Dajabón,,,Dajabón,19.5088,-71.6907,1.71,0.12,0.53,0.35,0.04,99
+1.243,Río Yaque del Norte,Monte Cristi,Guayubín,Villa Elisa,19.6641,-71.3228,1.91,0.26,0.6,0.13,0.02,90
+1.215,Río Yaguajal,Santiago Rodriguez,San Ignacio De Sabaneta,San Ignacio de Sabaneta,19.4635,-71.3309,2.34,0.09,0.42,0.49,0.03,136
+1.208,Río Ozama,Monte Plata,Monte Plata,Don Juan,18.7715,-69.9455,2.23,0.14,0.74,0.12,0.02,61
+1.191,Río Veragua,Espaillat,Gaspar Hernández,Veragua Arriba,19.5865,-70.3261,2.1,0.1,0.18,0.72,0.05,358
+1.188,Río Yaque del Sur,Azua,Las Yayas De Viajama,,18.5114,-71.037,3.34,0.08,0.3,0.62,0.02,476
+1.164,Río Jura,Azua,Azua,Peralta,18.5221,-70.8063,1.37,0.23,0.25,0.52,0.1,435
+1.159,Río Nagua,María Trinidad Sánchez,El Factor,El Factor,19.285,-69.9185,1.37,0.33,0.24,0.43,0.1,303
+1.156,Rio Libon,Dajabón,Restauración,Restauración,19.2841,-71.7492,2.15,0.09,0.21,0.7,0.04,240
+1.145,Río Cibao,Hato Mayor,Hato Mayor,Hato Mayor del Rey,18.7836,-69.2134,1.3,0.23,0.54,0.23,0.08,119
+1.141,Río Yaguajal,Santiago Rodriguez,San Ignacio De Sabaneta,San Ignacio de Sabaneta,19.4555,-71.3221,2.28,0.08,0.39,0.53,0.03,195
+1.14,Río Yubazo,San Cristóbal,Cambita Garabitos,Cambita Garabitos,18.4486,-70.1843,1.28,0.16,0.21,0.62,0.07,358
+1.137,Río Yaque del Norte,Santiago,Bisonó,Villa Bisonó,19.5372,-70.8767,1.53,0.11,0.49,0.4,0.02,72
+1.118,Río Duey,La Altagracia,Higüey,,18.6832,-68.7564,1.62,0.11,0.5,0.39,0.04,152
+1.029,Río Duey,La Altagracia,Higüey,,18.6973,-68.7645,1.65,0.1,0.46,0.44,0.03,170
+1.014,Rio Amina,Valverde,Mao,Guatapanal,19.4493,-70.9654,3.0,0.07,0.26,0.67,0.03,215
+1.014,Río Haina,San Cristóbal,San Cristóbal,,18.5153,-70.085,1.86,0.09,0.44,0.48,0.03,137
+0.98,Río Yaguajal,Santiago Rodriguez,San Ignacio De Sabaneta,San Ignacio de Sabaneta,19.4449,-71.3208,2.4,0.07,0.33,0.61,0.02,239
+0.98,Río La Savita,Monte Plata,Monte Plata,Don Juan,18.8596,-69.8847,1.51,0.1,0.45,0.45,0.03,214
+0.965,Rio Amina,Santiago,San José De Las Matas,San José de Las Matas,19.3679,-70.9736,2.38,0.1,0.14,0.76,0.06,262
+0.94,Río Guanuma,Monte Plata,Yamasá,Yamasá,18.7533,-70.0994,1.57,0.1,0.29,0.62,0.04,342
+0.938,Río Macasia,San Juan,Las Matas De Farfán,Matayaya,18.9211,-71.571,2.04,0.07,0.65,0.27,0.02,58
+0.927,Río Yamasá,Monte Plata,Yamasá,Yamasá,18.7691,-70.0108,1.66,0.09,0.48,0.44,0.03,209
+0.905,Río Yuna,Monseñor Nouel,Bonao,Bonao,18.953,-70.3582,1.33,0.11,0.45,0.44,0.03,227
+0.873,Río Jimenoa,La Vega,Jarabacoa,Jarabacoa,19.0943,-70.5995,1.51,0.09,0.24,0.67,0.04,469
+0.869,Rio Mao,Santiago Rodriguez,Monción,Monción,19.3822,-71.1589,1.85,0.28,0.12,0.6,0.15,320
+0.859,Río Boba,María Trinidad Sánchez,Nagua,,19.4369,-70.0937,1.4,0.1,0.3,0.61,0.04,316
+0.823,Río Jimenoa,La Vega,Jarabacoa,Jarabacoa,19.1106,-70.6095,1.49,0.09,0.21,0.7,0.04,424
+0.818,Río Soco,El Seibo,El Seibo,Santa Cruz de El Seibo,18.754,-69.0356,1.79,0.07,0.66,0.27,0.02,112
+0.816,Río San Juan,San Juan,San Juan,,18.7397,-71.1547,1.42,0.09,0.5,0.42,0.02,97
+0.793,Rio Amina,Santiago,San José De Las Matas,San José de Las Matas,19.3627,-70.9861,1.86,0.12,0.12,0.76,0.07,228
+0.792,Río Ozama,Monte Plata,Monte Plata,Los Botados,18.761,-69.9408,2.27,0.23,0.69,0.08,0.06,48
+0.771,Río Jagua,Santiago,Jánico,Sabana Iglesia,19.2824,-70.8073,1.79,0.21,0.1,0.69,0.11,355
+0.771,Río Yuma,La Altagracia,San Rafael Del Yuma,San Rafael del Yuma,18.443,-68.6753,1.44,0.1,0.74,0.16,0.0,52
+0.753,Río Tocino,Elías Piña,Pedro Santana,,19.0814,-71.5856,1.43,0.12,0.15,0.73,0.07,521
+0.745,Río Higuamo,Hato Mayor,Hato Mayor,Hato Mayor del Rey,18.7764,-69.3136,1.4,0.08,0.51,0.41,0.03,164
+0.739,Río Yaguajal,Santiago Rodriguez,San Ignacio De Sabaneta,,19.3584,-71.3406,1.84,0.1,0.13,0.77,0.06,290
+0.736,Río Cimacuan,Elías Piña,Juan Santiago,El Llano,18.7737,-71.591,1.67,0.15,0.1,0.75,0.07,623
+0.732,Río Yaguajal,Santiago Rodriguez,San Ignacio De Sabaneta,San Ignacio de Sabaneta,19.4314,-71.3242,1.59,0.07,0.27,0.66,0.03,206
+0.73,Río Soco,El Seibo,El Seibo,Santa Cruz de El Seibo,18.7642,-69.0228,1.49,0.08,0.6,0.32,0.02,141
+0.72,Río Haina,Santo Domingo,Pedro Brand,,18.5255,-70.0985,1.72,0.06,0.42,0.52,0.02,155
+0.719,Río Yuna,Monseñor Nouel,Bonao,,18.7788,-70.4447,2.59,0.16,0.08,0.76,0.1,614
+0.716,Río Yaque del Norte,Monte Cristi,Guayubín,Villa Vásquez,19.6758,-71.4007,1.76,0.34,0.57,0.09,0.03,49
+0.714,Río Guanuma,Monte Plata,Yamasá,Los Botados,18.6777,-70.0045,1.77,0.06,0.44,0.49,0.03,179
+0.701,Rio Aras,Sánchez Ramírez,Cevicos,,19.0982,-69.9152,1.53,0.28,0.1,0.61,0.07,167
+0.7,Río Haina,Santo Domingo,Pedro Brand,,18.5355,-70.1114,1.84,0.06,0.35,0.59,0.02,156
+0.694,Rio Amina,Santiago,San José De Las Matas,San José de Las Matas,19.4171,-70.9597,2.1,0.06,0.17,0.77,0.02,290
+0.675,Río Macasia,San Juan,Las Matas De Farfán,Matayaya,18.9238,-71.5848,1.97,0.05,0.6,0.34,0.02,64
+0.67,Río Yaque del Norte,Monte Cristi,Guayubín,Villa Elisa,19.6668,-71.3083,2.01,0.28,0.65,0.07,0.03,44
+0.653,Río Boba,María Trinidad Sánchez,Nagua,,19.4305,-69.9997,2.59,0.38,0.55,0.07,0.1,50
+0.636,Río Yuna,Duarte,Villa Riva,Villa Riva,19.1692,-69.8948,2.21,0.61,0.31,0.08,0.18,54
+0.63,Río Los Baos,San Juan,Vallejuelo,Vallejuelo,18.6808,-71.4103,2.12,0.08,0.11,0.8,0.04,562
+0.604,Río Yaque del Norte,Monte Cristi,Guayubín,Villa Vásquez,19.6848,-71.4138,1.95,0.36,0.58,0.06,0.03,44
+0.588,Río Camú,La Vega,Jarabacoa,,19.0922,-70.5502,1.53,0.31,0.1,0.59,0.17,397
+0.565,Río Artibonite,,,Bánica,19.0897,-71.7004,2.2,0.04,0.25,0.71,0.01,176
+0.564,Río Nizao,San José De Ocoa,Rancho Arriba,,18.6877,-70.4621,1.56,0.11,0.11,0.78,0.04,563
+0.564,Río Cuaba,Duarte,Pimentel,Pimentel,19.1747,-70.0957,2.31,0.35,0.6,0.06,0.05,42
+0.56,Rio Mao,Santiago Rodriguez,Monción,Monción,19.4333,-71.0874,2.23,0.06,0.13,0.81,0.03,250
+0.556,Río Boba,Hermanas Mirabal,Tenares,,19.4496,-70.2852,2.0,0.04,0.24,0.72,0.02,181
+0.532,Río Maguá,Hato Mayor,Hato Mayor,Guayabo Dulce,18.6959,-69.2804,1.45,0.1,0.79,0.11,0.03,47
+0.53,Río Blanco,San Juan,Bohechío,,19.0136,-71.0775,1.97,0.15,0.06,0.79,0.09,572
+0.527,Río Casuí,Hato Mayor,Hato Mayor,El Puerto,18.7785,-69.4496,1.61,0.05,0.48,0.47,0.01,139
+0.515,Río Ozama,Monte Plata,Monte Plata,,18.708,-69.9103,2.01,0.28,0.66,0.06,0.05,41
+0.507,Río Soco,El Seibo,El Seibo,,18.8515,-68.929,1.42,0.06,0.32,0.63,0.02,250
+0.506,Río Yaque del Norte,Monte Cristi,Guayubín,Villa Vásquez,19.6959,-71.4233,1.95,0.32,0.62,0.05,0.02,41
+0.492,Rio Amina,Santiago,San José De Las Matas,El Rubio,19.2893,-71.0678,4.37,0.09,0.08,0.83,0.05,520
+0.49,Río Cimacuan,Elías Piña,Juan Santiago,Juan Santiago,18.7602,-71.5846,1.94,0.08,0.1,0.82,0.03,577
+0.474,Río Yásica,Puerto Plata,Puerto Plata,Jamao al Norte,19.6141,-70.5288,2.4,0.05,0.14,0.81,0.02,454
+0.454,Río Macasia,Elías Piña,Comendador,Comendador,18.9396,-71.6802,1.92,0.04,0.33,0.63,0.01,104
+0.45,Río Pedernales,Pedernales,Pedernales,Pedernales,18.1129,-71.7436,1.59,0.12,0.08,0.8,0.07,341
+0.448,Río Artibonite,Elías Piña,Pedro Santana,Pedro Santana,19.0985,-71.69,1.76,0.04,0.21,0.75,0.01,195
+0.44,Río Cuaba,Duarte,Castillo,Pimentel,19.2013,-70.1076,2.51,0.3,0.66,0.05,0.11,40
+0.438,Río Boba,Hermanas Mirabal,Tenares,,19.4494,-70.2696,1.83,0.04,0.2,0.77,0.02,199
+0.431,Río Artibonite,,,,19.015,-71.7793,2.09,0.03,0.25,0.72,0.01,139
+0.427,Rio Amina,Santiago,San José De Las Matas,,19.2796,-71.0629,1.87,0.1,0.07,0.83,0.05,521
+0.426,Río Maguá,Santiago,San José De Las Matas,El Rubio,19.357,-71.1197,1.77,0.31,0.07,0.62,0.19,424
+0.421,Rio Amina,Santiago,San José De Las Matas,,19.255,-71.0433,1.76,0.1,0.08,0.82,0.05,561
+0.421,Río Jamao,Espaillat,Moca,Jamao al Norte,19.61,-70.4285,1.43,0.08,0.12,0.8,0.03,269
+0.413,Río Grande,Azua,Padre Las Casas,Bohechío,18.7738,-70.9859,1.23,0.1,0.1,0.79,0.03,382
+0.409,Río Azuí,El Seibo,El Seibo,Guayabo Dulce,18.6941,-69.2235,1.61,0.09,0.82,0.09,0.02,47
+0.409,Río Chavón,El Seibo,El Seibo,,18.7866,-68.8695,1.39,0.04,0.38,0.58,0.01,244
+0.394,Rio Amina,Santiago,San José De Las Matas,El Rubio,19.2939,-71.0659,3.48,0.08,0.07,0.85,0.04,554
+0.385,Río Camú,La Vega,La Vega,Jarabacoa,19.1073,-70.559,1.68,0.22,0.06,0.73,0.12,426
+0.382,Rio Amina,Santiago,San José De Las Matas,El Rubio,19.3389,-71.039,2.03,0.06,0.1,0.84,0.03,384
+0.379,Río Artibonite,Elías Piña,Bánica,,19.027,-71.768,1.57,0.04,0.25,0.71,0.01,139
+0.358,Río Yuma,La Altagracia,San Rafael Del Yuma,San Rafael del Yuma,18.4267,-68.6667,1.53,0.04,0.78,0.18,0.0,52
+0.357,Río Artibonite,Elías Piña,Bánica,Bánica,19.0379,-71.7537,1.54,0.04,0.28,0.68,0.01,133
+0.356,Río Camú,La Vega,La Vega,La Vega,19.2778,-70.5014,1.77,0.2,0.76,0.04,0.07,39
+0.338,Río Maimón,La Altagracia,Higüey,,18.8435,-68.7594,2.21,0.02,0.39,0.58,0.01,285
+0.338,Río Chavón,El Seibo,El Seibo,,18.6905,-68.9287,1.4,0.04,0.45,0.52,0.01,207
+0.327,Río Nizao,San Cristóbal,Cambita Garabitos,Cambita Garabitos,18.4336,-70.2595,2.1,0.37,0.04,0.58,0.2,829
+0.318,Río Guanuma,Monte Plata,Yamasá,Los Botados,18.684,-70.0201,1.49,0.03,0.43,0.54,0.01,206
+0.317,Río Maguá,Hato Mayor,Hato Mayor,Guayabo Dulce,18.6082,-69.2984,1.51,0.03,0.76,0.21,0.0,46
+0.316,Río Jaya,Duarte,San Francisco De Macorís,San Francisco de Macorís,19.2579,-70.2976,1.97,0.41,0.55,0.04,0.15,37
+0.314,Río Yaque del Norte,Monte Cristi,Guayubín,Villa Vásquez,19.7045,-71.4331,2.62,0.33,0.64,0.03,0.05,34
+0.311,Río Maguá,Santiago,San José De Las Matas,El Rubio,19.3421,-71.1204,1.72,0.08,0.08,0.85,0.04,453
+0.309,Río Yaque del Norte,Santiago,Jánico,Baitoa,19.2578,-70.6881,1.6,0.48,0.06,0.46,0.23,352
+0.295,Río Yásica,Puerto Plata,Puerto Plata,,19.6135,-70.5422,1.82,0.04,0.12,0.84,0.01,451
+0.287,Río Bajabonico,Puerto Plata,Altamira,Río Grande,19.6901,-70.779,1.8,0.05,0.09,0.85,0.02,334
+0.283,Río La Savita,Monte Plata,Monte Plata,Monte Plata,18.7893,-69.8299,1.93,0.18,0.79,0.03,0.05,34
+0.279,Rio Amina,Santiago,San José De Las Matas,,19.2659,-71.0557,1.65,0.08,0.07,0.85,0.04,565
+0.258,Río Azuí,Hato Mayor,Hato Mayor,Guayabo Dulce,18.6794,-69.2298,1.76,0.07,0.87,0.06,0.01,41
+0.249,Río Ozama,Monte Plata,Peralvillo,Esperalvillo,18.8495,-70.0022,1.94,0.02,0.28,0.7,0.0,166
+0.245,Río Ozama,Monte Plata,Yamasá,,18.8316,-70.1792,1.55,0.02,0.2,0.78,0.01,278
+0.245,Rio Yabon,El Seibo,El Seibo,,18.9449,-69.2982,1.27,0.03,0.19,0.78,0.01,243
+0.242,Río Ozama,Monte Plata,Peralvillo,Esperalvillo,18.8444,-70.0184,1.51,0.02,0.26,0.71,0.01,177
+0.228,Río Artibonite,Elías Piña,Pedro Santana,Pedro Santana,19.1066,-71.6748,1.62,0.03,0.14,0.83,0.01,309
+0.203,Río Nizao,San José De Ocoa,San José De Ocoa,,18.5988,-70.4207,2.06,0.04,0.08,0.88,0.0,541
+0.188,Río Boba,Duarte,San Francisco De Macorís,,19.4417,-70.1965,1.97,0.03,0.1,0.87,0.01,307
+0.177,Río Yaque del Norte,Santiago,Sabana Iglesia,Baitoa,19.3417,-70.7148,1.97,0.02,0.11,0.86,0.01,200
+0.173,Rio Bao,Santiago,San José De Las Matas,Juncalito Abajo,19.2802,-70.8734,1.89,0.04,0.08,0.89,0.01,309
+0.168,Río Jagua,Santiago,Jánico,Juncalito Abajo,19.2731,-70.819,1.82,0.03,0.11,0.87,0.01,410
+0.164,Río Chavón,La Romana,Guaymate,,18.5225,-68.8504,1.37,0.02,0.21,0.78,0.0,78
+0.163,Rio Bao,Santiago,San José De Las Matas,,19.0918,-71.04,1.83,0.07,0.04,0.89,0.04,781
+0.162,Río San Juan,San Juan,San Juan,,19.0329,-71.2964,1.57,0.32,0.03,0.65,0.18,746
+0.16,Río Boba,Duarte,San Francisco De Macorís,,19.444,-70.1811,1.69,0.04,0.08,0.88,0.01,314
+0.148,Río Cuaba,Duarte,Pimentel,Pimentel,19.1922,-70.1045,3.38,0.38,0.61,0.02,0.13,32
+0.129,Río Nizao,Peravia,Baní,Cambita Garabitos,18.4447,-70.2674,1.77,0.04,0.06,0.9,0.01,915
+0.127,Río Boba,María Trinidad Sánchez,Nagua,,19.4335,-69.9893,2.54,0.45,0.53,0.01,0.11,27
+0.126,Río Mahoma,San José De Ocoa,San José De Ocoa,,18.6203,-70.368,2.03,0.04,0.05,0.91,0.02,537
+0.125,Rio Bao,Santiago,San José De Las Matas,Juncalito Abajo,19.2712,-70.8848,1.84,0.04,0.06,0.91,0.01,295
+0.124,Río Artibonite,,,Pedro Santana,19.1157,-71.6582,1.45,0.03,0.1,0.87,0.01,432
+0.124,Río Nizao,San José De Ocoa,San José De Ocoa,,18.6112,-70.4314,1.54,0.04,0.07,0.9,0.0,533
+0.122,Río Yaque del Norte,La Vega,Jarabacoa,,19.081,-70.7144,1.45,0.05,0.06,0.9,0.03,633
+0.121,Río Yuna,Duarte,Villa Riva,Arenoso,19.1746,-69.8454,1.89,0.81,0.17,0.02,0.19,25
+0.115,Río San Juan,San Juan,San Juan,,19.1329,-71.2333,1.5,0.07,0.04,0.9,0.04,693
+0.112,Río Artibonito,Elías Piña,Pedro Santana,Río Limpio,19.274,-71.5773,2.01,0.02,0.09,0.89,0.01,428
+0.111,Río Mahoma,San José De Ocoa,San José De Ocoa,,18.6079,-70.3663,2.23,0.03,0.05,0.92,0.02,548
+0.111,Río Cuaba,Duarte,Pimentel,Pimentel,19.1841,-70.1005,2.86,0.39,0.6,0.01,0.08,28
+0.11,Río Limón,San Juan,San Juan,,19.0164,-71.2387,1.68,0.06,0.03,0.9,0.04,684
+0.108,Río Nizao,San Cristóbal,Cambita Garabitos,Cambita Garabitos,18.4557,-70.276,2.02,0.04,0.05,0.92,0.01,903
+0.106,Río Limón,San Juan,San Juan,,19.0178,-71.2231,1.84,0.08,0.02,0.9,0.05,670
+0.103,Río Artibonito,Elías Piña,Pedro Santana,Río Limpio,19.2675,-71.5903,2.06,0.02,0.07,0.91,0.01,421
+0.098,Rio Mao,Santiago Rodriguez,Monción,,19.3394,-71.2357,2.16,0.03,0.05,0.92,0.01,367
+0.097,Río Yaque del Norte,Santiago,Jánico,,19.2002,-70.677,2.0,0.03,0.05,0.92,0.01,355
+0.086,Río La Savita,Monte Plata,Monte Plata,Monte Plata,18.7773,-69.8222,1.96,0.1,0.89,0.01,0.02,31
+0.082,Río Nizao,La Vega,Constanza,,18.7651,-70.54,1.59,0.05,0.03,0.92,0.02,882
+0.08,Río Yaque del Norte,La Vega,Jarabacoa,,19.0736,-70.8869,1.33,0.05,0.04,0.91,0.02,646
+0.08,Río Yuma,La Altagracia,Higüey,,18.5314,-68.6988,1.6,0.5,0.49,0.01,0.08,13
+0.079,Rio Mao,Santiago Rodriguez,Monción,,19.3502,-71.2286,2.19,0.02,0.05,0.93,0.01,343
+0.076,Río Mahoma,San Cristóbal,Los Cacaos,,18.5949,-70.366,2.05,0.02,0.05,0.93,0.01,539
+0.07,Río Jagua,Santiago,Jánico,Juncalito Abajo,19.1827,-70.8771,1.58,0.04,0.04,0.93,0.02,495
+0.07,Río Jagua,Santiago,Jánico,Juncalito Abajo,19.1975,-70.8688,1.55,0.04,0.04,0.93,0.02,497
+0.066,Río San Juan,San Juan,San Juan,,19.1147,-71.2922,1.94,0.03,0.03,0.94,0.02,643
+0.061,Rio Mao,Santiago,San José De Las Matas,,19.36,-71.2203,1.98,0.02,0.05,0.93,0.01,344
+0.059,Río Yaque del Norte,Monte Cristi,Monte Cristi,,19.7792,-71.5881,1.46,0.72,0.27,0.01,0.03,18
+0.054,Río Blanco,Monseñor Nouel,Bonao,,18.8824,-70.5429,1.5,0.04,0.03,0.93,0.02,982
+0.054,Rio Bao,Santiago,San José De Las Matas,,19.1055,-71.0366,1.96,0.03,0.03,0.94,0.01,806
+0.051,Río Artibonito,Dajabón,Restauración,Río Limpio,19.2609,-71.6023,1.97,0.01,0.06,0.93,0.0,404
+0.051,Rio Bao,Santiago,San José De Las Matas,,19.1843,-70.9892,2.04,0.02,0.03,0.94,0.01,803
+0.049,Río Yaque del Norte,Valverde,Mao,Mao,19.5911,-71.0667,1.76,0.43,0.56,0.01,0.11,26
+0.048,Rio Bao,Santiago,San José De Las Matas,,19.26,-70.8943,1.81,0.02,0.04,0.94,0.01,300
+0.042,Río Mijo,San Juan,San Juan,,18.9473,-71.1249,1.81,0.03,0.02,0.95,0.01,1104
+0.04,Río Yaque del Norte,La Vega,Jarabacoa,,19.0777,-70.7961,1.32,0.02,0.05,0.93,0.01,594
+0.038,Rio Bao,Santiago,San José De Las Matas,,19.172,-70.996,1.95,0.02,0.03,0.95,0.01,808
+0.036,Río Las Cuevas,Azua,Guayabal,,18.6938,-70.7086,1.33,0.03,0.03,0.94,0.01,780
+0.035,Río Yuna,Duarte,Arenoso,Agua Santa del Yuna,19.1674,-69.8308,1.66,0.86,0.14,0.01,0.22,15
+0.033,Rio Bao,Santiago,San José De Las Matas,,19.1951,-70.9804,1.88,0.02,0.03,0.95,0.01,792
+0.032,Río Mijo,San Juan,San Juan,,18.9331,-71.1215,1.89,0.02,0.02,0.95,0.01,1114
+0.03,Río Yaque del Sur,San Juan,Bohechío,,18.9528,-70.9648,1.58,0.03,0.02,0.95,0.01,1018
+0.03,Río Yaque del Sur,San Juan,Bohechío,,18.9409,-70.9774,1.53,0.03,0.02,0.95,0.01,1026
+0.03,Río Nizao,San Cristóbal,Los Cacaos,El Cacao,18.5129,-70.3474,2.07,0.02,0.03,0.96,0.01,739
+0.027,Río Grande,Azua,Padre Las Casas,,18.8605,-70.8621,1.61,0.02,0.03,0.95,0.01,935
+0.026,Río Maguá,Santiago,San José De Las Matas,,19.2626,-71.1509,1.74,0.02,0.02,0.96,0.01,761
+0.026,Río Nizao,San José De Ocoa,San José De Ocoa,El Cacao,18.5214,-70.3581,1.86,0.02,0.02,0.96,0.01,719
+0.025,Río La Savita,Monte Plata,Monte Plata,,18.7018,-69.8111,1.66,0.38,0.61,0.0,0.09,32
+0.023,Rio Libon,Dajabón,Restauración,Restauración,19.2435,-71.6827,1.29,0.01,0.06,0.93,0.0,264
+0.021,Río Grande,Azua,Padre Las Casas,,18.8468,-70.872,1.55,0.01,0.03,0.96,0.0,930
+0.008,Río Camú,La Vega,Jima Abajo,Jima Abajo,19.1609,-70.3492,2.32,0.38,0.61,0.0,0.07,13
+0.005,Río Yaque del Norte,Valverde,Mao,Jaibón,19.6271,-71.1453,1.41,0.59,0.41,0.0,0.15,25
+0.005,Río Camú,La Vega,La Vega,Jima Abajo,19.1655,-70.3594,2.53,0.33,0.67,0.0,0.01,12
+0.003,Río Camú,Sánchez Ramírez,Fantino,Fantino,19.1583,-70.267,3.77,0.22,0.78,0.0,0.01,15
+0.003,Río La Savita,Monte Plata,Monte Plata,Monte Plata,18.7656,-69.814,1.86,0.12,0.88,0.0,0.03,31
+0.0,Río Yaque del Norte,Monte Cristi,Castañuelas,Castañuelas,19.7539,-71.5635,1.74,0.78,0.22,0.0,0.08,7
+0.0,Río Yaque del Norte,Monte Cristi,Monte Cristi,,19.7666,-71.5741,1.6,0.76,0.24,0.0,0.07,8
+0.0,Río Camú,La Vega,La Vega,Cenoví,19.2115,-70.4257,1.94,0.36,0.64,0.0,0.02,18
+0.0,Río Camú,La Vega,La Vega,Jima Abajo,19.1695,-70.3704,2.23,0.5,0.5,0.0,0.01,11
+0.0,Río Camú,Sánchez Ramírez,Fantino,Fantino,19.1597,-70.258,2.39,0.15,0.85,0.0,0.01,14
+0.0,Río Camú,Sánchez Ramírez,La Mata,Las Guáranas,19.1567,-70.1784,2.15,0.42,0.58,0.0,0.05,14
+0.0,Río Camú,Duarte,Pimentel,Las Guáranas,19.1577,-70.1648,2.13,0.39,0.61,0.0,0.05,14
+0.0,Río Boba,María Trinidad Sánchez,Nagua,Arroyo Salado,19.4511,-69.9288,1.93,0.65,0.35,0.0,0.21,17
+0.0,Río Cenoví,Duarte,San Francisco De Macorís,Cenoví,19.2024,-70.34,1.68,0.88,0.12,0.0,0.24,7
+0.0,Río Jaya,Duarte,Las Guáranas,Las Guáranas,19.2049,-70.2798,2.16,0.66,0.34,0.0,0.13,15
+0.0,Río Jaya,Duarte,San Francisco De Macorís,Las Guáranas,19.1935,-70.2742,2.18,0.6,0.4,0.0,0.05,12
+0.0,Río Ozama,Monte Plata,Monte Plata,,18.6806,-69.8485,1.58,0.43,0.57,0.0,0.07,21
+0.0,Río Ozama,Monte Plata,Monte Plata,,18.6682,-69.8376,1.73,0.49,0.51,0.0,0.09,20
+0.0,Río Yabacao,Monte Plata,Monte Plata,,18.6112,-69.7511,1.34,0.46,0.54,0.0,0.03,22
+0.0,Río Yabacao,Monte Plata,Bayaguana,Bayaguana,18.6829,-69.6437,1.51,0.47,0.53,0.0,0.13,16

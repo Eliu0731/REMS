@@ -1,0 +1,40 @@
+# REMS
+
+Mapa de **altura sobre el río** en vista oblicua para la República Dominicana: el relieve flota sobre un cielo azul oscuro y se tiñe según los metros que hay sobre el cauce más cercano
+(azul oscuro = el río, crema = terreno alto). Se calcula con el DTM de 15 m de Google (GEM-15) y el cauce de OpenStreetMap, y se renderiza con Blender (Cycles).
+
+![Río Yaque del Norte](ejemplos/yaque_del_norte.jpg)
+
+## Uso
+```python
+import rems
+rems.generar(
+    "Río Yaque del Norte",
+    bbox=(-71.14, 19.44, -70.80, 19.66),               # zona donde se calcula la altura (debe incluir el río)
+    escena=(-71.04002, 19.44115, -70.79975, 19.63286),  # recorte que se renderiza (deja fuera costuras o zonas más bajas que el río)
+    subtitulo="Altura sobre el río, entre Mao y Esperanza (Valverde, República Dominicana)",
+)
+```
+Deja un JPG de 2400×1350. Con `ancho=960, alto=540, muestras=8` sale un borrador en segundos. El DEM se baja por celdas de 1° (~220 MB), se recorta y se borra.
+
+Parámetros útiles: `nombres_rio` (limita los ríos por fragmento del nombre), `hmax` (m donde termina la escala, 25), `exageracion` (vertical, 3,5), `rumbo` / `cabeceo` / `dist` / `lente` / `tx` / `ty` (cámara),
+`az_sol` / `el_sol` (luz), `desvanecer` (difuminado hacia el horizonte), `blender` (`"bpy"` usa el módulo de pip; o la ruta a un ejecutable de Blender).
+La cámara por defecto mira hacia el sur (`rumbo=186`): pon el río al norte del punto de mira. Para mirar al norte usa `rumbo` ≈ 10 y baja `ty`.
+
+## Dónde aplicarlo
+[`SITIOS.md`](SITIOS.md) tiene el listado de tramos candidatos del país con su evaluación (incluye Yaque del Sur y Yuna). `sitios.csv` trae las 232 ventanas puntuadas.
+Para repetir la búsqueda: `python buscar_sitios.py` (unos 15 min; baja y borra cada celda del GEM-15).
+
+![candidatos](ejemplos/candidatos.jpg)
+
+## Cómo se calcula
+1. DEM GEM-15 (15 m, terreno desnudo, EGM96). El DTM enmascara el agua: esos huecos son el río.
+2. Cauce: ríos de OpenFreeMap (z14) rasterizados. El nivel del agua es la cota mínima de la orilla (7×7 celdas) suavizada a lo largo del cauce.
+3. Altura sobre el río = cota − nivel del agua del cauce más cercano (distancia euclídea). Lo que queda más bajo que el río se pone en 0.
+4. Color con escala logarítmica (0 → `hmax`), textura sobre una malla de 15 m con exageración vertical, sol bajo, render Cycles con fondo transparente, cielo y rótulos con Pillow.
+
+## Límites
+- Las costuras entre celdas del GEM-15 y los bloques sin dato salen como manchas de azul oscuro: hay que recortar la escena. En llanuras casi planas (Bajo Yuna, Boba, Yonú) el ruido del DEM domina.
+- Es una altura sobre el cauce más cercano, no una simulación de inundación; no tiene en cuenta caudales, diques ni pendiente del río.
+- Solo la zona UTM 19N (toda la RD). Los nombres de río y su geometría vienen de OpenStreetMap y pueden tener huecos.
+- Datos: GEM-15 DTM © Google (CC BY 4.0), OpenStreetMap, límites del IGN (DPA), GeoNames. Fuentes: Fira Sans (OFL).
