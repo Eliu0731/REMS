@@ -18,6 +18,27 @@ Más ejemplos (mismos parámetros, solo cambian `bbox`, `escena` y la cámara):
 ![Río Bajabonico](ejemplos/bajabonico.jpg)
 `rems.generar("Río Bajabonico", bbox=(-71.0, 19.71, -70.78, 19.87), escena=(-70.9828, 19.7587, -70.8568, 19.8252), nombres_rio=["Bajabonico"], rumbo=150, dist=7500, cabeceo=26, tx=0.60, ty=0.53)`
 
+![Río Yaque del Sur en Monte Grande](ejemplos/monte_grande_altura.jpg)
+`rems.generar(**rems.SITIOS["Yaque del Sur · Monte Grande (Azua)"])` (meandro en 18.5243, -71.0417; relieve v1.1, malla ×2, cauce suavizado)
+
+## Calidad del relieve y texturas
+Probado en Monte Grande (escena de 8 × 6.5 km, cámara a 5 km). Todo se activa con parámetros de `rems.generar` (y en el Colab con los campos del formulario).
+
+| Opción | Qué hace | Resultado en la prueba |
+|---|---|---|
+| `version="1.1"` | DTM GEM-15 v1.1 (SAR + GEDI, sin franjas de órbita) en lugar de la v1.0 | Llanura de inundación más limpia, menos moteado. Queda unos 2.6 m más baja en promedio; las costuras en bloque siguen. **Recomendado** |
+| `remuestreo=2` | Malla de 7.5 m con spline cúbico | Normales más suaves al acercar la cámara; no añade datos. **Recomendado de cerca** |
+| `suavizar_rio=0.8` | Gaussiano solo sobre el color | Quita los dientes de sierra del cauce rasterizado. **Recomendado** (1.4 ya desenfoca) |
+| `suavizar=0.7` | Gaussiano sobre relieve y color | Pierde detalle sin ganar limpieza. No recomendado |
+| `detalle=0.6` | Relieve fino procedural en la normal | Casi imperceptible a esta distancia; es cosmético, no son datos |
+| `textura="altura"` | Color por altura sobre el río | Estilo del proyecto |
+| `textura="mixta"` | Azul hasta 8 m sobre el río y tinte por altitud encima | Muestra río y relieve a la vez |
+| `textura="gris"` | Relieve crema con el cauce en azul | Máximo detalle de forma |
+| `textura="hipsometrica"` | Color por altitud | El río se pierde; útil sin cauce |
+| Imagen satelital (Sentinel-2) | Sin implementar | Las escenas son accesibles, queda pendiente |
+
+Fuentes que revisé: LiDAR nacional de República Dominicana: hay un plan de vuelos en preparación y no encontré datos públicos aún. Copernicus GLO-30 (30 m) es accesible, pero tiene la mitad de resolución que GEM-15 y no lo probé.
+
 ## Uso en Colab
 Abre `rems_colab.ipynb` con el botón de arriba: eliges el sitio en una lista (o pones tus coordenadas), la resolución y las muestras, y descargas la imagen. Instala Blender 4.2 portable en la sesión (`rems.instalar_blender()`); no necesita GPU. Un borrador de 960×540 tarda unos 15 s; el render completo (2400×1350, 40 muestras), unos 3 min.
 

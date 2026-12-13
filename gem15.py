@@ -7,6 +7,8 @@ Alturas ortométricas EGM96; píxeles sin dato = NaN. Catálogo: https://storage
 import os, math, json, urllib.request
 
 BASE = "https://storage.googleapis.com/climate-and-sustainability/gem-15"
+RAIZ = "https://storage.googleapis.com/climate-and-sustainability"
+VERSIONES = {"1.0": "gem-15", "1.1": "gem-15_v1.1.0"}      # «gem-15» es la v1.0 (sep. 2026); la v1.1 (dic. 2026) usa SAR + GEDI y elimina las franjas de órbita
 CREDITO = "GEM-15 DTM 15 m © Google (CC BY 4.0)"
 
 
@@ -27,8 +29,9 @@ def celdas(bbox):
     return out
 
 
-def url_dtm(grupo, celda):
-    """URL del COG del DTM de la celda; lee el item STAC y, si no responde, usa la ruta habitual."""
+def url_dtm(grupo, celda, version="1.0"):
+    """URL del COG del DTM de la celda. version="1.0" (la de siempre; lee el item STAC) o "1.1" (carpeta gem-15_v1.1.0)."""
+    if str(version) != "1.0": return f"{RAIZ}/{VERSIONES[str(version)]}/{grupo}/{celda}/dtm/zall/mosaic.tif"
     try:
         with urllib.request.urlopen(f"{BASE}/stac/gem-15/{grupo}/{celda}/{celda}.json", timeout=60) as r:
             return json.load(r)["assets"]["dtm"]["href"]
@@ -36,16 +39,16 @@ def url_dtm(grupo, celda):
         return f"{BASE}/{grupo}/{celda}/dtm/zall/mosaic.tif"
 
 
-def fuentes(bbox):
+def fuentes(bbox, version="1.0"):
     """URLs de los DTM que cubren la hoja."""
-    return [url_dtm(g, c) for g, c in celdas(bbox)]
+    return [url_dtm(g, c, version) for g, c in celdas(bbox)]
 
 
 def descargar(url, carpeta):
     """Baja un COG al disco (reanuda no; ~220 MB por celda). Devuelve la ruta local."""
-    os.makedirs(carpeta, exist_ok=True); ruta = os.path.join(carpeta, url.split("/gem-15/")[1].replace("/", "_"))
+    os.makedirs(carpeta, exist_ok=True); rel = url.split("climate-and-sustainability/")[1]; ruta = os.path.join(carpeta, rel.replace("/", "_"))
     if os.path.exists(ruta) and os.path.getsize(ruta) > 1e6: return ruta
-    print(f"  bajando {url.split('/gem-15/')[1]} …")
+    print(f"  bajando {rel} …")
     tmp = ruta + ".part"
     with urllib.request.urlopen(url, timeout=300) as r, open(tmp, "wb") as f:
         while True:

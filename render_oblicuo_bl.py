@@ -3,7 +3,7 @@ Terreno con color por altura sobre el río (albedo.png con alfa), cámara en per
 import sys, json, math, numpy as np, bpy
 from mathutils import Vector
 P=json.load(open(sys.argv[sys.argv.index("--")+1] if "--" in sys.argv else sys.argv[1])); C=P["carpeta"]
-z=np.load(C+"/z_crop.npy").astype(np.float32); h,w=z.shape; cs=15.0
+z=np.load(C+"/z_crop.npy").astype(np.float32); h,w=z.shape; cs=float(P.get("cs",15.0))
 EX=P["exageracion"]; z0=float(z.min()); zz=(z-z0)*EX
 bpy.ops.wm.read_factory_settings(use_empty=True)
 xs=np.arange(w,dtype=np.float32)*cs; ys=(h-1-np.arange(h,dtype=np.float32))*cs
@@ -17,6 +17,14 @@ ob=bpy.data.objects.new("terreno",me); bpy.context.scene.collection.objects.link
 mat=bpy.data.materials.new("m"); mat.use_nodes=True; nt=mat.node_tree; nt.nodes.clear()
 tc=nt.nodes.new("ShaderNodeTexCoord"); im=nt.nodes.new("ShaderNodeTexImage"); im.image=bpy.data.images.load(C+"/albedo.png"); im.interpolation="Linear"; im.extension="EXTEND"
 pb=nt.nodes.new("ShaderNodeBsdfPrincipled"); pb.inputs["Roughness"].default_value=0.92
+if P.get("detalle",0)>0:      # relieve fino procedural (cosmético): dos octavas de ruido que perturban la normal
+    for esc,fuerza in ((0.045,1.0),(0.20,0.45)):
+        nz=nt.nodes.new("ShaderNodeTexNoise"); nz.noise_dimensions="3D"; nz.inputs["Scale"].default_value=esc; nz.inputs["Detail"].default_value=6.0; nz.inputs["Roughness"].default_value=0.6
+        bp=nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value=min(1.0,P["detalle"]*fuerza); bp.inputs["Distance"].default_value=0.6
+        nt.links.new(tc.outputs["Object"],nz.inputs["Vector"]); nt.links.new(nz.outputs["Fac"],bp.inputs["Height"])
+        if "prev" in dir(): nt.links.new(prev.outputs["Normal"],bp.inputs["Normal"])
+        prev=bp
+    nt.links.new(prev.outputs["Normal"],pb.inputs["Normal"])
 for nombre in ("Specular IOR Level","Specular"):
     if nombre in pb.inputs: pb.inputs[nombre].default_value=0.04; break
 tp=nt.nodes.new("ShaderNodeBsdfTransparent"); mx=nt.nodes.new("ShaderNodeMixShader"); o=nt.nodes.new("ShaderNodeOutputMaterial")
